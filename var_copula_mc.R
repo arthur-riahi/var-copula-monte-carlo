@@ -345,12 +345,13 @@ sigma2_dax_next <- cf_dax["omega"] +
 last_sp <- tail(sp_ret,1)
 last_dax <- tail(dax_ret,1)
 
+# rugarch: mu is the unconditional mean, so the AR term applies to (r - mu)
 sim_sp <- as.numeric(cf_sp["mu"]+
-  cf_sp["ar1"]*last_sp +
+  cf_sp["ar1"]*(last_sp - cf_sp["mu"]) +
   sqrt(sigma2_sp_next)*eps_sp)
 
 sim_dax <- as.numeric(cf_dax["mu"] +
-  cf_dax["ar1"]*last_dax+
+  cf_dax["ar1"]*(last_dax - cf_dax["mu"]) +
   sqrt(sigma2_dax_next)*eps_dax)
 
 sim_port <- 0.5*sim_sp + 0.5*sim_dax

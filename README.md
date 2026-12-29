@@ -6,8 +6,8 @@ One-week Value at Risk (VaR) of an equally weighted S&P 500 and DAX portfolio, e
 
 | Confidence | One-week VaR | Reading |
 |---|---|---|
-| 95% | -2.32% | 5% chance of losing more than 2.32% in a week |
-| 99% | -3.88% | 1% chance of losing more than 3.88% in a week |
+| 95% | -2.30% | 5% chance of losing more than 2.30% in a week |
+| 99% | -3.86% | 1% chance of losing more than 3.86% in a week |
 
 ## Method
 
